@@ -1,0 +1,11 @@
+.parent{
+    border:1px solid red;
+    display: flex;
+    gap:3px;
+    justify-content: space-around;
+}
+.child{
+    color:green;
+    height: 200px;
+    width:200px ;
+}
